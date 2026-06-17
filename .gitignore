@@ -1,0 +1,35 @@
+# Xcode
+# See https://github.com/github/gitignore/blob/main/Swift.gitignore
+
+# User settings
+.xcuserstate
+.xcuserdata/
+
+# Build products
+build/
+DerivedData/
+*/DerivedData/
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+
+# Xcode workspace
+xcuserdata/
+*.xcworkspace
+
+# App icons
+*.appiconset/*.png
+
+# macOS
+.DS_Store
